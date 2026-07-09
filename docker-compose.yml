@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  naec-db:
+    image: postgres:15-alpine
+    container_name: naecconnect-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: naecconnect
+      POSTGRES_USER: naecuser
+      POSTGRES_PASSWORD: naecpass
+    ports:
+      - "5432:5432"
+    volumes:
+      - naec-db-data:/var/lib/postgresql/data
+
+volumes:
+  naec-db-data:

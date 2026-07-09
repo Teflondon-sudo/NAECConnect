@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NAEC Connect</string>
+    <string name="app_description">Enterprise Collaboration Platform for Nigeria Atomic Energy Commission</string>
+    
+    <!-- Authentication -->
+    <string name="welcome_title">Welcome to NAEC Connect</string>
+    <string name="welcome_subtitle">Your secure digital workplace</string>
+    <string name="login_email_hint">Email Address</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="fingerprint_login">Fingerprint Login</string>
+    
+    <!-- Home -->
+    <string name="home_greeting">Welcome back</string>
+    <string name="unread_messages">Unread Messages</string>
+    <string name="upcoming_meetings">Upcoming Meetings</string>
+    <string name="pending_approvals">Pending Approvals</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="today_schedule">Today\'s Schedule</string>
+    <string name="recent_notifications">Recent Notifications</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+</resources>
